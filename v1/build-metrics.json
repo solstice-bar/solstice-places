@@ -1,0 +1,105 @@
+{
+ "generatedAt": "2026-10-28T17:55:35.126Z",
+ "prod": "https://solstice-bar.github.io/solstice-places/v1",
+ "rows": [
+  {
+   "key": "lab.permits",
+   "label": "footprints of register permits",
+   "prod": null,
+   "beta": 17399,
+   "change": null,
+   "state": "new"
+  },
+  {
+   "key": "lab.places",
+   "label": "OSM places measured on the pavement",
+   "prod": null,
+   "beta": 18829,
+   "change": null,
+   "state": "new"
+  },
+  {
+   "key": "names.osm",
+   "label": "register names from OSM",
+   "prod": 10579,
+   "beta": 10579,
+   "change": 0,
+   "state": "ok"
+  },
+  {
+   "key": "names.sireneA",
+   "label": "register names by SIRENE rule A",
+   "prod": 725,
+   "beta": 725,
+   "change": 0,
+   "state": "ok"
+  },
+  {
+   "key": "names.sireneC",
+   "label": "register names by SIRENE rule C",
+   "prod": 333,
+   "beta": 334,
+   "change": 0.003003003003003003,
+   "state": "ok"
+  },
+  {
+   "key": "names.total",
+   "label": "register names",
+   "prod": 11982,
+   "beta": 12064,
+   "change": 0.006843598731430479,
+   "state": "ok"
+  },
+  {
+   "key": "places.frontage",
+   "label": "OSM places with a street number",
+   "prod": 16432,
+   "beta": 16437,
+   "change": 0.00030428432327166507,
+   "state": "ok"
+  },
+  {
+   "key": "places.skyline",
+   "label": "OSM places with a skyline",
+   "prod": 159258,
+   "beta": 159258,
+   "change": 0,
+   "state": "ok"
+  },
+  {
+   "key": "places.terrace",
+   "label": "OSM places with a terrace",
+   "prod": 30759,
+   "beta": 30843,
+   "change": 0.0027309080269189503,
+   "state": "ok"
+  },
+  {
+   "key": "places.total",
+   "label": "OSM places",
+   "prod": 159263,
+   "beta": 159263,
+   "change": 0,
+   "state": "ok"
+  },
+  {
+   "key": "register.categories",
+   "label": "register categories",
+   "prod": null,
+   "beta": 15623,
+   "change": null,
+   "state": "new"
+  },
+  {
+   "key": "register.skylines",
+   "label": "register skylines",
+   "prod": null,
+   "beta": 24043,
+   "change": null,
+   "state": "new"
+  }
+ ],
+ "pass": true,
+ "tolerance": 0.02,
+ "minBase": 100
+}
