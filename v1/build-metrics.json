@@ -1,93 +1,94 @@
 {
- "generatedAt": "2026-11-05T13:58:31.323Z",
+ "generatedAt": "2026-12-07T15:29:56.327Z",
  "prod": "https://solstice-bar.github.io/solstice-places/v1",
  "rows": [
   {
    "key": "lab.permits",
    "label": "footprints of register permits",
-   "prod": 17399,
-   "beta": 17398,
-   "change": -0.000057474567503879534,
+   "prod": 17398,
+   "beta": 17393,
+   "change": -0.0002873893550982872,
    "state": "ok"
   },
   {
    "key": "lab.places",
    "label": "OSM places measured on the pavement",
    "prod": 18829,
-   "beta": 18829,
-   "change": 0,
+   "beta": 18884,
+   "change": 0.002921026076796431,
    "state": "ok"
   },
   {
    "key": "names.osm",
    "label": "register names from OSM",
    "prod": 10579,
-   "beta": 10579,
-   "change": 0,
+   "beta": 10600,
+   "change": 0.0019850647509216373,
    "state": "ok"
   },
   {
    "key": "names.sireneA",
    "label": "register names by SIRENE rule A",
-   "prod": 725,
-   "beta": 783,
-   "change": 0.08,
+   "prod": 783,
+   "beta": 782,
+   "change": -0.001277139208173691,
    "state": "ok"
   },
   {
    "key": "names.sireneC",
    "label": "register names by SIRENE rule C",
-   "prod": 334,
-   "beta": 355,
-   "change": 0.06287425149700598,
+   "prod": 355,
+   "beta": 361,
+   "change": 0.016901408450704224,
    "state": "ok"
   },
   {
    "key": "names.total",
    "label": "register names",
-   "prod": 12064,
-   "beta": 12169,
-   "change": 0.008703580901856764,
+   "prod": 12169,
+   "beta": 12276,
+   "change": 0.008792834250965569,
    "state": "ok"
   },
   {
    "key": "places.frontage",
    "label": "OSM places with a street number",
-   "prod": 16437,
-   "beta": 16559,
-   "change": 0.0074222790046845535,
-   "state": "ok"
+   "prod": 16559,
+   "beta": 13319,
+   "change": -0.19566398937133886,
+   "state": "expected",
+   "reason": "Counts the places given a house number by the BAN, which is asked only for places without one in OSM. Since 8dd96d5 the tiles read contact:housenumber/contact:street when addr:* is absent (French mappers moved ~7,900 Paris addresses there), so ~3,200 places carry OSM's number and no longer need the BAN's: fewer BAN numbers, not fewer numbers. Passes until production has a build with contact:*."
   },
   {
    "key": "places.skyline",
    "label": "OSM places with a skyline",
    "prod": 159258,
-   "beta": 159258,
-   "change": 0,
+   "beta": 159559,
+   "change": 0.0018900149443042108,
    "state": "ok"
   },
   {
    "key": "places.terrace",
    "label": "OSM places with a terrace",
    "prod": 30843,
-   "beta": 30843,
-   "change": 0,
+   "beta": 31169,
+   "change": 0.010569659241967384,
    "state": "ok"
   },
   {
    "key": "places.total",
    "label": "OSM places",
    "prod": 159263,
-   "beta": 159263,
-   "change": 0,
+   "beta": 159564,
+   "change": 0.0018899556080194395,
    "state": "ok"
   },
   {
    "key": "register.categories",
    "label": "register categories",
    "prod": 15623,
-   "beta": 15623,
-   "change": 0,
+   "beta": 15665,
+   "change": 0.0026883441080458297,
    "state": "ok"
   },
   {
