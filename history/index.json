@@ -1762,6 +1762,75 @@
    "tag": "beta-20261215T140147Z-c588387",
    "edits": "20261215T140147Z-c588387.edits.json.gz",
    "fingerprint": "29109892e409d2b5faa12271b984b0b1be012b68f2b0c5d01085eeb0e70ba651"
+  },
+  {
+   "id": "20261217T144226Z-81debef",
+   "builtAt": "2026-12-17T14:42:26.509Z",
+   "builtFrom": "81debef0e683f5a830936ccf3565d859faa7bb59",
+   "inputs": {
+    "osm": [
+     {
+      "extract": "france-latest.osm.pbf",
+      "timestamp": "2026-11-29T21:21:19Z",
+      "read": 193170,
+      "kept": 161060
+     }
+    ],
+    "register": "938bd6a811908935d78148bd28516c3106284f121d3b6fb3c59fce03567f7a0a",
+    "teamCorrections": "944b737a6d4e4fe81e28c55b7f680320a5d9505dcfa8fc57a4da89ac10d8ce46",
+    "sireneEvidence": "1b6b4e6b0c0141f211dd10373946c1b781d4bce04015f262eea5d48aaa269e47"
+   },
+   "previous": {
+    "builtFrom": "c5883878853f0554d2e13b69f5671e34b6702be7",
+    "generatedAt": "2026-12-15T13:30:50.767Z",
+    "fingerprint": "29109892e409d2b5faa12271b984b0b1be012b68f2b0c5d01085eeb0e70ba651"
+   },
+   "changes": 5348,
+   "idsChanged": {
+    "permits": 0,
+    "places": 0
+   },
+   "counts": {
+    "osm.frontage.changed": 3,
+    "osm.horizon.changed": 54,
+    "permit.measured-from.removed": 62,
+    "permit.skyline.removed": 5229
+   },
+   "tag": "beta-20261217T144226Z-81debef",
+   "edits": "20261217T144226Z-81debef.edits.json.gz",
+   "fingerprint": "201272dd70cccb2a1cf1198335aa3f0c56c7b0be51afcb9a4b46f9d7822d48e4"
+  },
+  {
+   "id": "20261217T152618Z-4d3f9a5",
+   "builtAt": "2026-12-17T15:26:18.843Z",
+   "builtFrom": "4d3f9a5a1f646d3a393b86ca42d14e057f60e846",
+   "inputs": {
+    "osm": [
+     {
+      "extract": "france-latest.osm.pbf",
+      "timestamp": "2026-11-29T21:21:19Z",
+      "read": 193170,
+      "kept": 161060
+     }
+    ],
+    "register": "938bd6a811908935d78148bd28516c3106284f121d3b6fb3c59fce03567f7a0a",
+    "teamCorrections": "944b737a6d4e4fe81e28c55b7f680320a5d9505dcfa8fc57a4da89ac10d8ce46",
+    "sireneEvidence": "1b6b4e6b0c0141f211dd10373946c1b781d4bce04015f262eea5d48aaa269e47"
+   },
+   "previous": {
+    "builtFrom": "81debef0e683f5a830936ccf3565d859faa7bb59",
+    "generatedAt": "2026-12-17T14:29:37.298Z",
+    "fingerprint": "201272dd70cccb2a1cf1198335aa3f0c56c7b0be51afcb9a4b46f9d7822d48e4"
+   },
+   "changes": 0,
+   "idsChanged": {
+    "permits": 0,
+    "places": 0
+   },
+   "counts": {},
+   "tag": "beta-20261217T152618Z-4d3f9a5",
+   "edits": "20261217T152618Z-4d3f9a5.edits.json.gz",
+   "fingerprint": "6eb59203e40ecf84b6e2be1fa6bdb9515deef1a182156dc0b1d953a72e998713"
   }
  ]
 }
