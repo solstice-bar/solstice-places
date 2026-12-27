@@ -1,21 +1,21 @@
 {
- "generatedAt": "2026-12-17T15:29:40.762Z",
+ "generatedAt": "2026-12-27T12:31:32.917Z",
  "prod": "https://solstice-bar.github.io/solstice-places/v1",
  "rows": [
   {
    "key": "lab.permits",
    "label": "footprints of register permits",
    "prod": 17392,
-   "beta": 17392,
-   "change": 0,
+   "beta": 17389,
+   "change": -0.00017249310027598897,
    "state": "ok"
   },
   {
    "key": "lab.places",
    "label": "OSM places measured on the pavement",
    "prod": 18884,
-   "beta": 18884,
-   "change": 0,
+   "beta": 18930,
+   "change": 0.002435924592247405,
    "state": "ok"
   },
   {
@@ -46,16 +46,16 @@
    "key": "names.total",
    "label": "register names",
    "prod": 12301,
-   "beta": 12301,
-   "change": 0,
+   "beta": 12320,
+   "change": 0.001544589870742216,
    "state": "ok"
   },
   {
    "key": "places.frontage",
    "label": "OSM places with a street number",
    "prod": 13319,
-   "beta": 13319,
-   "change": 0,
+   "beta": 13323,
+   "change": 0.00030032284706059013,
    "state": "ok"
   },
   {
@@ -93,11 +93,10 @@
   {
    "key": "register.skylines",
    "label": "register skylines",
-   "prod": 24043,
+   "prod": 18814,
    "beta": 18814,
-   "change": -0.2174853387680406,
-   "state": "expected",
-   "reason": "Since feature/displays-no-sun (2026-12-17, the owner's rule after MIC MAC's toy display was drawn for its sun) the register's skylines are measured only for permits with somewhere to sit: the ~5,200 shop displays (ÉTALAGE) and counters (COMMERCE ACCESSOIRE), which the app shows with no terrace and no sun, no longer get one. Passes until production has a build with the rule."
+   "change": 0,
+   "state": "ok"
   }
  ],
  "pass": true,
